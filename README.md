@@ -134,8 +134,5 @@ Each model notebook saves its metrics to `metrics_all.csv` in its results folder
 - Weather, public holidays and other external factors are not included.
 
 ## Author
-**<Your Nadeesha Sewwandhi>** · <National nstitue of business management - kandy innovation center ]
+**< Nadeesha Sewwandhi >** · <National nstitue of business management - kandy innovation center ]
 
-
-## License
-<Licence name, for example MIT>
